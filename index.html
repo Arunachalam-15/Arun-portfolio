@@ -1,0 +1,669 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Asimovian&family=BBH+Sans+Bartle&family=Bree+Serif&family=Sarina&family=Tektur:wght@400..900&display=swap" rel="stylesheet">
+</head>
+   <style>
+    *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'poppins',sans-serif;
+}
+body{
+    background: black;
+    backdrop-filter: blur(2px);
+}
+#container{
+    width:100%;
+    padding:40px;
+    margin:100px auto;
+    display:flex;
+    flex-direction:row;
+    justify-content: center;
+}
+.container2
+{
+    position:relative;
+    bottom:90px;
+    margin:100px auto;
+    display:flex;
+    flex-direction:row;
+    justify-content: center;
+    
+    
+}
+.box1,.box2,.box3{
+    width:250px;
+    height:300px;
+    margin:0px 10px 30px 100px;
+    background:aqua;
+    backdrop-filter: 2px;
+    transition: 1s;
+    border-radius:20px;
+    cursor: pointer;
+    
+}
+.box4,.box5,.box6
+{
+    position:relative;
+    
+    width:250px;
+    height:300px;
+    margin:0px 10px 30px 100px;
+    background:aqua;
+    backdrop-filter: 2px;
+    transition: 1s;
+    border-radius:20px;
+    cursor: pointer;
+
+}
+
+.boxtext1
+{
+    position: relative;
+    font-size: 50px;
+    top:120px;
+    left:60px;
+    color: black;
+    cursor: pointer;
+    
+}
+.box1:hover{
+    transform:scale(1.2);
+    background: url(Application\ sc.png);
+    
+    z-index:2;
+    box-shadow: 2px 2px 2px black;
+}
+.boxtext2
+{
+    position: relative;
+    font-size: 45px;
+    top:120px;
+    left:80px;
+    color: black;
+    cursor: pointer;
+}
+
+.box2:hover{
+    transform:scale(1.2);
+    background: url(mgmart\ shot.png);
+    backdrop-filter: blur(2px);
+    z-index:2;
+    box-shadow: 2px 2px 2px black;
+    color: black;
+    cursor: pointer;
+}
+.boxtext3
+{
+    position: relative;
+    font-size: 45px;
+    top:125px;
+    left:17px;
+    color: black;
+    cursor: pointer;
+}
+.box3:hover{
+     transform:scale(1.2);
+    background: url(wireframe.png);
+    backdrop-filter: blur(2px);
+    z-index:2;
+    box-shadow: 2px 2px 2px black;
+    color: black;
+}
+.boxtext4
+{
+     position: relative;
+    font-size: 45px;
+    top:125px;
+    left:55px;
+    color: black;
+    cursor: pointer;
+}
+.box4:hover{
+     transform:scale(1.2);
+    background: url(figmaa.png);
+    backdrop-filter: blur(2px);
+    z-index:2;
+    box-shadow: 2px 2px 2px black;
+    color: black;
+}
+.boxtext5
+{
+    position:relative;
+    font-size: 45px;
+    top:125px;
+    left:10px;
+    color: black;
+    cursor: pointer;
+}
+.box5:hover{
+     transform:scale(1.2);
+    background: url(wordpress.png);
+    backdrop-filter: blur(2px);
+    z-index:2;
+    box-shadow: 2px 2px 2px black;
+    color: black;
+}
+    
+
+
+
+a{
+    color:white;
+    text-decoration:none;
+}
+.navbar{
+    position:sticky;
+    left:0;
+    top:0;
+    width:100%;
+    padding:25px 9%;
+    backdrop-filter: blur(2px);
+    background-color: rgba(0, 0, 0, 0.144);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index:100;
+    visibility: hidden;
+    opacity: 0;
+    animation:show-content 1.5s linear forwards;
+}
+@keyframes show-content{
+    100%{
+        visibility: visible;
+        opacity:1;
+    }
+}
+.navbar .logo{
+    font-size:30px;
+    font-weight:700;
+    z-index: 2;
+    color: aqua;
+}
+.navbar u1
+{
+    display:inline-block;
+    list-style:none;
+    display:flex;
+    }
+.navbar u1 li a
+{
+    margin-left:35px;
+    font-size:20px;
+    font-weight: 500;
+    transition:.5s;
+}
+.navbar u1 li:hover a,
+.navbar u1 li.active a{
+    color:aqua;
+}
+.home{
+    display:flex;
+    align-items:center;
+    height:100vh;
+    padding:60px 9% 0;
+    color:black;
+}
+.home-info h1{
+    font-size:40px;
+    
+  font-family: "BBH Sans Bartle", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color:white
+
+
+}
+.home-info h2{
+    font-size:32px;
+    margin-top:-10px;
+    color: white;
+}
+.home-info h2 span{
+    display:inline-block;
+    color:transparent;
+    -webkit-text-stroke: .5px aqua;
+    
+
+
+}
+
+
+.home-info p{
+    font-size:16px;
+    margin:10px 0 25px;
+    color: white;
+}
+.home-info .btn-sci
+{
+    display: flex;
+    align-items: center;
+}
+.btn{
+    display: inline-block;
+    padding: 10px 30px;
+    background:aqua;
+    border:2px solid aqua;
+    border-radius: 40px;
+    box-shadow:0 0 10px aqua;
+    font-size: 16px;
+    color:white;
+    font-weight: 600;
+    transition: .5s;
+}
+.btn:hover{
+    background:transparent;
+    color:aqua;
+    box-shadow: none;
+}
+.home-info .btn-sci .btn-sci{
+    margin-left:20px;
+}
+.home-info .btn-sci .sci a
+{
+    display:inline-flex;
+    padding:8px;
+    border:2px solid aqua;
+    border-radius:50%;
+    font-size: 20px;
+    color:aqua;
+     margin:0 8px;
+    transition:.5s; 
+}
+.home-info .btn-sci .sci a:hover{
+    background:aqua;
+    color:#1f242d;
+    box-shadow:0 0 10px aqua;
+
+}
+.home-img .img-box
+{
+    position:relative;
+    width:32vw;
+    height:32vw;
+    
+    border-radius:50%;
+    padding:5px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+.home-img .img-box::before,
+.home-img .img-box::after
+
+{   content:'';
+    position: absolute;
+    width:500px;
+    height:500px;
+    background: conic-gradient( aqua);
+}
+.home-img .img-box .img-item
+{
+    position:relative;
+    width:100%;
+    height:100%;
+    background:#1f242d;
+    border-radius:50%;
+    border:.1px solid aqua;
+    display:flex;
+    justify-content:center;
+    z-index: 1;
+    overflow:hidden;
+
+}
+.home-img .img-box .img-item img{
+    position:absolute;
+    
+    display:block;
+    width:100%;
+    height: 100%;
+    object-fit:cover;
+    mix-blend-mode: lighten;
+}
+.bars-animation
+{
+    position:absolute;
+    width:100%;
+    height:100%;
+    display:flex;
+    z-index: -1;
+    
+}
+#abouthead
+{
+    position: relative;
+    left:520px;
+    width:320px;
+    
+    
+  font-family: "BBH Sans Bartle", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+  color: aqua;
+}
+
+.about
+{
+    position:relative;
+    width:1200px;
+    height:250px;
+    
+    left:80px;
+    top:30px;
+     font-family: "Bree Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 20px;
+  color: white;
+}
+#projecthead
+{
+
+    position: relative;
+    left:520px;
+    width:320px;
+    top:70px;
+    
+    
+  font-family: "BBH Sans Bartle", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+  color: aqua;
+}
+#contacthead
+{
+    position: relative;
+     
+    bottom:100px;
+    width:400px;
+    left:520px;
+    font-family: "BBH Sans Bartle", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+  color: aqua;
+
+}
+ #form{
+    position: relative;
+    left:26%;
+    bottom:30px;
+        width:700px;
+        margin:20hv auto 0 auto;
+        background-color: black;
+        border-radius: 5px;
+        padding: 30px;
+        color: aqua;
+    
+
+      }
+      
+      #form button{
+        background-color: aqua;
+        color: black;
+        border:3px solid aqua;
+        border-radius: 5px;
+        padding: 10px;
+        margin:20px 0px;
+        cursor: pointer;
+        font-size: 20px;
+        width:100%;
+      }
+      .input-group{
+        display: flex;
+        flex-direction: column;
+        margin-bottom: 15px;
+        font-size: 30px;
+      }
+      .input-group input{
+        border-radius: 5px;
+        font-size: 20px;
+        color: black;
+        padding: 20px;
+        margin-top: 7px;
+        border: 2px solid aqua;
+      }
+      .input-group input:hover{
+        background-color: aqua;
+      }
+      .input-group input:focus{
+        outline-color: black;
+      }
+      .input-group .error{
+        color: red;
+        font-size: 20px;
+        margin-top: 5px;
+      }
+      .input-group.success input{
+        border-color: rgb(29, 226, 29);
+      }
+      .input-group.error input{
+        border-color: red;
+      }
+      #aa
+      {
+        color: black;
+      }
+
+
+
+
+
+
+
+
+
+
+   </style>
+<link href='https://cdn.boxicons.com/fonts/brands/boxicons-brands.min.css' rel='stylesheet'></head>
+<body> 
+    <nav class="navbar">
+        <a href="#" class="logo">portfolio</a>
+    <u1>  
+        <li class="active"><a  href="#">Home</a></li>
+         <li><a  href="#abouthead">About</a></li>        
+         <li><a  href="#projecthead">project</a></li>
+           <li><a  href="#contacthead">contact</a></li>
+        
+    </u1>
+    </nav>
+    <div class="bars-animation">
+        <div class="bar" style="--i:6;"></div>
+        <div class="bar" style="--i:5;"></div>
+        <div class="bar" style="--i:4;"></div>
+        <div class="bar" style="--i:3;"></div>
+        <div class="bar" style="--i:2;"></div>
+        <div class="bar" style="--i:1;"></div>
+    </div>
+    <section class="home">
+        <div class="home-info">
+            <h1>ARUNACHALAM</h1>
+            <h2>I'm a 
+                <span>UI/UX Desingner</span></h2>
+            <p>As s fresher,I'm excited to start my career and contribute creative solutions to real-world Projects.
+                I'm excited to grow, collaborate with creative teams, and design products that <br>make a positive impact.
+            </p>
+            <div class="btn-sci">
+            <a href="#" class="btn"> Download cv</a>
+            <div class="sci">
+                
+                <a href="#"><i class='bxl  bx-linkedin'></i> </a>
+                <a href="#"><i class='bxl  bx-instagram' ></i> </a>
+                <a href="#"><i class='bxl  bx-facebook'></i> </a>
+
+            </div>
+        </div>   
+        </div>
+       <div class="home-img">
+        <div class="img-box">
+            <div class="img-item">
+                <img src="arun.jpg" >
+            </div>
+        </div>
+       </div>
+    </section>
+    
+        <h1 id="abouthead">About Me</h1>
+        <div class="about">
+            <p style="display: inline-block;">Hi, I'm <span style="color: aqua;"><h2 style="display: inline-block;"> ARUN</h2></span>, a passionate <span style="color: aqua; display: inline-block;"><h2>UI/UX Designer</h2></span>skilled in crafting user-cetered and visually appealing digital experiences.I specialize in <span style="color: aqua;"><h2 style="display: inline-block;">Figma </h2></span> for design and prototying, and I bring my concepts to life using<span style="color: aqua;"><h2 style="display: inline-block;">HTML,CSS,</h2></span> and <span style="color: aqua;"><h2 style="display: inline-block;">Wordpress.</h2></span> My <br>goal is to create clean, responsive and intuitive designs that not only look great but also provide a smooth user experience. I enjoy turing ideas into reality-from wireframes to functional interfaces with creativity, precision and attention to detail. Then<br> I've completed training in <span style="color: aqua;"><h2 style="display: inline-block;">Wireframing</h2></span> and <span style="color: aqua;"><h2 style="display: inline-block;">Adobe XD</h2></span>, where I learned to transform ideas into structured, intuitive layouts and interactive prototypes. My goal is to design interfaces that not only look great but also make every interaction<br> simple and enjoyable for users. I'm constantly learning and exploring new design tools to improve my creativity and design process.</p>
+
+
+
+        </div>
+        <h1 id="projecthead">PROJECTS</h1>
+    
+    <div id="container">
+        <div class="box1">
+            <h1 class="boxtext1"><a id="aa" href="https://arunachalam-15.github.io/appli/">HTML</a></h1>
+        
+        </div>
+         <div class="box2">
+              <h1 class="boxtext2"><a id="aa" href="https://arunachalam-15.github.io/MG/">CSS</a></h1>
+              
+              </div>
+          <div class="box3">
+            <h1 class="boxtext3"><a id="aa" href="https://share.balsamiq.com/c/nHsnH8hE1a7RwaBis9bGUQ.jpg">Wireframe</a></h1>
+          </div>
+        </div>
+        <div class="container2">
+         <div class="box4">
+                <h1 class="boxtext4"><a id="aa" href="https://www.figma.com/design/PlIcjMgAtg7JEXh494JInX/Download-App--Community-?node-id=150-2&t=ezzgwWs1L6BQeZHy-1">FIGMA</a></h1>
+        </div>
+        <div class="box5">
+                 <h1 class="boxtext5"><a id="aa" href="https://dev-arunachalam.pantheonsite.io/"> Wordpress</a> </h1>
+        </div>
+        
+        </div>
+       
+        <h1 id="contacthead">CONTACT ME</h1>
+        <div class="container">
+        <form action="" id="form">
+            
+            <div class="input-group">
+                <label for="username"> Name</label>
+                <input type="text" id="username" name="username" placeholder="Name">
+                <div class="error"></div>
+            </div>
+
+            <div class="input-group">
+                <label for="email">Email</label>
+                <input type="text" id="email" name="email" placeholder="email">
+                <div class="error"></div>
+            </div>
+
+            <div class="input-group">
+                <label for="phone">Phone Number</label>
+                <input type="phone" id="phone" name="phone" placeholder="Phone Number">
+                <div class="error"></div>
+            </div>
+             <div class="input-group">
+                <label for="message">Message</label>
+                <input type="message" id="message" name="message" placeholder="Message">
+                <div class="error"></div>
+            </div>
+            <button type="submit">Submit</button>
+
+
+
+        </form>
+    </div>
+    <script>
+    const form = document.querySelector('#form')
+    const name = document.querySelector('#username');
+    const email = document.querySelector('#email');
+    const phone = document.querySelector('#phone');
+    const message = document.querySelector('#message');
+
+    form.addEventListener('submit',(e)=>{
+        e.preventDefault()
+        validateInputs();
+    })
+
+    function validateInputs(){
+        const usernameVal = username.value.trim()
+        const emailVal = email.value.trim();
+        const phoneVal = phone.value.trim();
+        const messageVal = message.value.trim();
+
+        if(usernameVal===''){
+            setError(username,'Name is required')
+        }
+        else{
+           setSuccess(username)
+        }
+
+        if(emailVal===''){
+            setError(email,'Email is required')
+        }
+        else if(!validateEmail(emailVal)){
+            setError(email,'Please enter a valid email')
+        }
+        else{
+            setSuccess(email)
+        }
+
+        if(phoneVal === ''){
+            setError(phone,'Phone Number is required')
+        }
+        else if(phoneVal.length<10){
+            setError(phone,'Phone Number must be 10 number long')
+        }
+        else{
+            setSuccess(phone)
+        }
+
+        if(message === ''){
+            serError(message,'Message is required')
+        }
+        else if(message){
+            setError(message,'Message is required')
+        }
+        else{
+            setSuccess(message)
+        }
+
+
+    }
+
+    function setError(element,message){
+        const inputGroup = element.parentElement;
+        const errorElement = inputGroup.querySelector('.error');
+
+        errorElement.innerText = message;
+        inputGroup.classList.add('error')
+        inputGroup.classList.remove('success')
+    }
+
+    function setSuccess(element){
+        const inputGroup = element.parentElement;
+        const errorElement = inputGroup.querySelector('.error');
+
+        errorElement.innerText = "";
+        inputGroup.classList.add('success')
+        inputGroup.classList.remove('error')
+    }
+    const validateEmail = (email) => {
+  return String(email)
+    .toLowerCase()
+    .match(
+      /^(([^<>()[\]\\.,;:\s@"]+(\.[^<>()[\]\\.,;:\s@"]+)*)|.(".+"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,}))$/
+    );
+};
+</script>
+            
+    
+
+        
+
+        
+    </body>
+    </html>
